@@ -1,4 +1,4 @@
-#Fall of Nan and Liao, Formation of Da Ji Guo
+### Fall of Nan and Liao, Formation of Da Ji Guo
 
    The history of the Earth Kingdom started with the birth of Hao Zan in the year 36 BU. The firstborn son of Duke Hao Wan of Xia, who served as a vassal to the Kingdom of Nan, Hao Zan was a promising intellectual and earthbending prodigy with an ambition to rule the world. With the death of Hao Wan at age 56 in the year 18 BU, a young Hao Zan became a prestigious member of the Nanan Court, to the extent that he was chosen to serve as the regent to the ill and childless King Wu Xi in the year 14 BU.
 
